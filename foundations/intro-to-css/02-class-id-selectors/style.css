@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.odd-number {
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+    background-color: rgb(236, 158, 216);
+}
+
+.three {
+    font-size: 24px;
+}
+
+#four {
+    font-weight: 700;
+    background-color: hsl(110, 100%, 65%);
+}
+
+#two {
+    font-size: 36px;
+    color: #717ce3
+}
